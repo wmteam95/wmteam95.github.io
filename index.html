@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Valijon Maxmudov — Loyihalar</title>
+<meta name="claude:search" content="Valijon Maxmudovning Windows va Android dasturlari katalogi. Har bir dastur skrinshot, platforma, qisqa tavsif va yuklab olish tugmasi bilan kartochkada; Windows/Android filtri bor. Minimal oq dizayn, portfolio uslubida. Ilovalar ro'yxati, dasturlar portfoliosi.">
+<meta name="description" content="Valijon Maxmudovning bepul Windows va Android dasturlari.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: tajribali dasturchi portfoliosi — sokin, aniq, ortiqcha bezaksiz
+   IDEA: ilovalar vitrinasi — har bir kartochka dasturning o'z oynasi (skrinshot)
+   PICTURE: skrinshotlar to'ri; Windows oynalari kenglikda, Android ekranlari telefon ramkasida
+   COLOUR and TYPE: oq fon, siyoh #0b0d12, bitta ko'k aksent #3E5BD8; Geist
+   LAYOUT: kichik ism, sarlavha + AI eslatma, filtr, 3 ustunli to'r, aloqa footer */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0a0b0f);--ink:light-dark(#0b0d12,#ececf1);--mut:light-dark(#62666f,#9a9ea8);--line:light-dark(#e8e9ee,#20232b);--soft:light-dark(#f5f6f9,#14161c);--acc:#3E5BD8}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Geist,Inter,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.02em}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(5vw,16px)}
+:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.nav{display:flex;align-items:center;gap:10px;padding:28px 0;font-weight:600}
+.dot{width:28px;height:28px;border-radius:8px;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-size:13px;font-weight:700}
+.intro{padding:clamp(24px,6vw,72px) 0 32px}
+.intro h1{font-size:clamp(36px,5.5vw,52px);font-weight:600}
+.intro p{margin:14px 0 0;color:var(--mut);font-size:17px;max-width:56ch}
+.ai{display:inline-flex;align-items:center;gap:8px;margin-top:22px;padding:8px 14px;border-radius:999px;background:var(--soft);border:1px solid var(--line);font-size:14px;color:var(--mut)}
+.ai svg{flex:none;color:var(--acc)}
+</style>
+<div class="wrap">
+  <nav class="nav"><span class="dot">VM</span>Valijon Maxmudov</nav>
+  <header class="intro">
+    <h1>Dasturlar</h1>
+    <p>Kundalik ish, o'qish va ta'lim uchun yaratgan bepul Windows va Android dasturlarim.</p>
+    <div class="ai"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.2 6.3L20.5 10l-6.3 2.2L12 18.5l-2.2-6.3L3.5 10l6.3-1.7z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>Dasturlar Valijon Maxmudov tomonidan AI yordamida tayyorlanmoqda</div>
+  </header>
+</div>
+
+<style>
+.bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 0 24px;border-bottom:1px solid var(--line);margin-bottom:28px}
+.tabs{display:flex;gap:4px;padding:4px;border-radius:12px;background:var(--soft);border:1px solid var(--line)}
+.tabs button{min-height:40px;padding:0 16px;border:0;border-radius:9px;background:none;color:var(--mut);font:500 15px Geist,sans-serif;cursor:pointer}
+.tabs button span{opacity:.6;margin-left:4px}
+.tabs button[aria-pressed=true]{background:var(--bg);color:var(--ink);box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.count{font-size:14px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px;padding-bottom:64px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{display:flex;flex-direction:column;animation:in .4s ease-out both}
+@keyframes in{from{opacity:0;transform:translateY(8px)}}
+.shot{position:relative;aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:var(--soft);border:1px solid var(--line);display:grid;place-items:center;transition:transform .2s}
+.card:hover .shot{transform:translateY(-3px)}
+.shot.win img{width:100%;height:100%;object-fit:cover;object-position:top left}
+.shot.and img{height:88%;width:auto;margin-top:12%;align-self:start;border-radius:14px 14px 0 0;box-shadow:0 0 0 5px light-dark(#0b0d12,#2a2d36),0 12px 30px rgba(0,0,0,.18)}
+.ph{text-align:center;color:var(--mut);font-size:13px}
+.ph b{display:block;font-size:30px;color:var(--ink);opacity:.18;letter-spacing:-.02em}
+.plat{display:flex;align-items:center;gap:6px;margin-top:16px;font-size:13px;color:var(--mut)}
+.card h3{font-size:20px;font-weight:600;margin-top:4px}
+.card p{margin:6px 0 16px;color:var(--mut);font-size:15px;flex:1}
+.dl{align-self:flex-start;min-height:44px;display:inline-flex;align-items:center;gap:8px;padding:0 18px;border-radius:10px;background:var(--ink);color:var(--bg);font-weight:500;font-size:15px;text-decoration:none}
+.dl:hover{background:var(--acc);color:#fff}
+.empty{grid-column:1/-1;color:var(--mut)}
+</style>
+<main class="wrap">
+  <div class="bar">
+    <div class="tabs" role="group" aria-label="Platforma" id="tabs"></div>
+    <span class="count" id="count"></span>
+  </div>
+  <div class="grid" id="grid"></div>
+</main>
+
+<style>
+footer{border-top:1px solid var(--line);padding:40px 0 48px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:24px}
+footer h2{font-size:22px;font-weight:600}
+footer p{margin:6px 0 0;color:var(--mut);font-size:15px}
+.contacts{display:flex;flex-wrap:wrap;gap:10px;align-items:flex-start}
+.contacts a{min-height:44px;display:inline-flex;align-items:center;gap:8px;padding:0 16px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-weight:500;font-size:15px}
+.contacts a:hover{border-color:var(--acc);color:var(--acc)}
+.copy{width:100%;color:var(--mut);font-size:13px;margin-top:8px}
+</style>
+<footer>
+  <div class="wrap">
+    <div><h2>Aloqa uchun</h2><p>Taklif, xato yoki savol bo'lsa, yozing.</p></div>
+    <div class="contacts">
+      <a href="mailto:valijon1937@gmail.com"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>valijon1937@gmail.com</a>
+      <a href="https://t.me/wmteam95"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.5 4.2 2.9 11.4c-1.2.5-1.2 1.2-.2 1.5l4.8 1.5 1.8 5.6c.2.6.4.8.9.8.4 0 .6-.2.9-.4l2.3-2.2 4.7 3.5c.9.5 1.5.2 1.7-.8l3.1-14.6c.3-1.3-.5-1.9-1.4-1.5zM9.6 14.2l8.7-5.5c.4-.3.8-.1.5.2l-7.3 6.6-.3 3z"/></svg>@wmteam95</a>
+    </div>
+    <div class="copy">© <span id="yr"></span> Valijon Maxmudov</div>
+  </div>
+</footer>
+
+<script>
+{
+const ICON={
+  Windows:'<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 5.5 10.5 4.4v7.1H3zM11.5 4.3 21 3v8.5h-9.5zM3 12.5h7.5v7.1L3 18.5zM11.5 12.5H21V21l-9.5-1.3z"/></svg>',
+  Android:'<svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.6 9.5l1.7-3a.4.4 0 0 0-.7-.4l-1.8 3A10.5 10.5 0 0 0 12 8a10.5 10.5 0 0 0-4.8 1.1l-1.8-3a.4.4 0 1 0-.7.4l1.7 3A9.6 9.6 0 0 0 2 17h20a9.6 9.6 0 0 0-4.4-7.5zM7.5 14.2a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm9 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/></svg>'
+};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const initials=n=>esc(n.split(/\s+/).map(w=>w[0]).join('').slice(0,2).toUpperCase());
+let apps=[],filter='all';
+try{filter=localStorage.getItem('loy-f')||'all'}catch(e){}
+
+function shot(a){
+  const kind=a.platform==='Android'?'and':'win';
+  return a.screenshot
+    ?`<div class="shot ${kind}"><img src="${esc(a.screenshot)}" alt="${esc(a.name)} skrinshoti" loading="lazy"></div>`
+    :`<div class="shot"><div class="ph"><b>${initials(a.name)}</b>Skrinshot tez orada</div></div>`;
+}
+function render(){
+  const n=p=>apps.filter(a=>p==='all'||a.platform===p).length;
+  $('tabs').innerHTML=[['all','Hammasi'],['Windows','Windows'],['Android','Android']]
+    .map(([k,l])=>`<button data-f="${k}" aria-pressed="${filter===k}">${l}<span>${n(k)}</span></button>`).join('');
+  const list=apps.filter(a=>filter==='all'||a.platform===filter);
+  $('count').textContent=list.length+' ta dastur';
+  $('grid').innerHTML=list.length?list.map((a,i)=>`<article class="card" style="animation-delay:${i*50}ms">
+    ${shot(a)}
+    <div class="plat">${ICON[a.platform]||''}${esc(a.platform)}</div>
+    <h3>${esc(a.name)}</h3>
+    <p>${esc(a.desc)}</p>
+    <a class="dl" href="${esc(a.url)}">Yuklab olish<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 4v12m0 0l-5-5m5 5l5-5M5 20h14"/></svg></a>
+  </article>`).join(''):'<p class="empty">Bu platforma uchun hozircha dastur yo\'q.</p>';
+}
+$('tabs').addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  filter=b.dataset.f;try{localStorage.setItem('loy-f',filter)}catch(e){}
+  render();
+});
+$('yr').textContent=new Date().getFullYear();
+fetch('apps.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{apps=Array.isArray(d)?d:[];render()})
+  .catch(()=>{$('grid').innerHTML='<p class="empty">Ro\'yxatni yuklab bo\'lmadi. Sahifani yangilang.</p>'});
+render();
+}
+</script>
+</body>
+</html>

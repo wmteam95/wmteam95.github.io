@@ -1,0 +1,8 @@
+[
+{"id":"ka-klaviatura","name":"KA Klaviatura","platform":"Windows","desc":"O'zbek tilida 10 barmoq usulida tez va to'g'ri yozishni o'rgatadigan trenajor. Lotin, kirill va yangi alifbo, real matnlar bilan mashq.","screenshot":"screens/ka-klaviatura.webp","url":"https://github.com/wmteam95/ka-klaviatura"},
+{"id":"ka-screen-recorder","name":"KA Screen Recorder","platform":"Windows","desc":"Dars videolari uchun ekran yozish dasturi. Kadr sichqonchaga ergashadi, bosilgan hotkeylar videoda avtomatik chiqadi.","screenshot":"screens/ka-screen-recorder.webp","url":"https://github.com/wmteam95/ka-screen-recorder"},
+{"id":"data-maxmudov-sql","name":"DM SQL","platform":"Windows","desc":"SQL kursining videodarslari, materiallari va ichki SQL Server muhiti bitta dasturda. Boshqa hech narsa o'rnatish shart emas.","screenshot":"","url":"https://github.com/wmteam95/data-maxmudov-sql"},
+{"id":"solar-installer","name":"Solar Installer","platform":"Android","desc":"Quyosh stansiyasi o'rnatuvchilar uchun string va kabel kalkulyatorlari, kompas, quyosh yo'li va invertor xato kodlari.","screenshot":"","url":"https://github.com/wmteam95/solar-installer-releases"},
+{"id":"pro-os","name":"Pro OS","platform":"Android","desc":"Odatlar, kunlik ishlar, haftalik rejalar, xarajatlar, to'lovlar va kitoblar uchun minimalistik ilova.","screenshot":"screens/pro-os.webp","url":"https://github.com/wmteam95/pro-os"},
+{"id":"kurs-oquvchilar","name":"KS Students","platform":"Android","desc":"Kurs o'quvchilari, to'lovlar va qarzlarni internetsiz yuritish. Muddat kelganda telefonga eslatma keladi.","screenshot":"","url":"https://github.com/wmteam95/kurs-oquvchilar"}
+]
