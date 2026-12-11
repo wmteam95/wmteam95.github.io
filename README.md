@@ -4,14 +4,30 @@ Bepul Windows va Android dasturlarim bir sahifada: **https://wmteam95.github.io*
 
 ## Yangi dastur qo'shish
 
-Sahifadagi barcha dasturlar `apps.json` faylidan olinadi. Yangi dastur qo'shish uchun shu faylga bitta yozuv qo'shing:
+1. `apps.json` faylini oching va ✏️ (Edit) tugmasini bosing. Ro'yxat oxiriga yangi yozuv qo'shing (oldingi qatordan keyin vergul qo'yishni unutmang):
 
 ```json
-{"id":"repo-nomi","name":"Dastur nomi","platform":"Windows","desc":"Qisqa tavsif","screenshot":"screens/repo-nomi.webp","url":"https://github.com/wmteam95/repo-nomi"}
+{"id":"repo-nomi","name":"Dastur nomi","platform":"Android","tagline":"Bir qatorlik shior","desc":"Qisqa tavsif, 1–2 gap.","screenshots":[],"url":"https://github.com/wmteam95/repo-nomi"}
 ```
 
 - `platform`: `Windows` yoki `Android`
-- `screenshot`: rasmni `screens/` papkasiga yuklang (bo'sh qoldirilsa, "Skrinshot tez orada" chiqadi)
 - `url`: "Yuklab olish" tugmasi ochadigan sahifa
+- `note` (ixtiyoriy): kartochka ostidagi kichik izoh
 
-Fayl GitHub'ning o'zida ✏️ (Edit) tugmasi bilan tahrirlanadi, sahifa 1–2 daqiqada yangilanadi.
+2. Skrinshotlarni `raw/repo-nomi/` papkasiga yuklang: **Add file → Upload files**, so'ng yuqoridagi yo'lga papka nomini yozing. Rasmlar nomi bo'yicha tartiblanadi (`01.png`, `02.png` …), birinchisi asosiy rasm bo'ladi.
+
+Qolganini GitHub o'zi qiladi: rasmlarni kichraytiradi, `apps.json` ga yozadi va 1–2 daqiqada sahifa yangilanadi.
+
+## Skrinshotni yangilash
+
+Dastur yangilanganda `raw/repo-nomi/` dagi eski rasmni xuddi shu nom bilan yangisiga almashtiring yoki o'chirib, yangisini yuklang.
+
+## Tuzilma
+
+| Papka / fayl | Vazifasi |
+|---|---|
+| `index.html` | Sahifaning o'zi |
+| `apps.json` | Dasturlar ro'yxati |
+| `raw/` | Asl skrinshotlar (siz yuklaysiz) |
+| `screens/` | Sahifa uchun tayyorlangan rasmlar (avtomatik) |
+| `tools/build_screens.py` | Rasmlarni tayyorlovchi skript |
