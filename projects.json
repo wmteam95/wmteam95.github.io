@@ -1,0 +1,151 @@
+{
+  "_izoh": "Dasturlardagi 'Boshqa loyihalar' bo'limi uchun kanal va saytlar. Dasturlar ro'yxati apps.json dan olinadi.",
+  "channels": [
+    {
+      "abbr": "KA",
+      "title": "Kompyuter Akademiyasi",
+      "desc": "Kompyuter savodxonligini oshirishga yo'naltirilgan asosiy loyiha",
+      "color": "#3E5BD8",
+      "links": [
+        {
+          "label": "Telegram",
+          "url": "https://t.me/Kompyuter_Akademiyasi"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/channel/UC_9lnaTDpVTRtqDblskeUbA"
+        }
+      ]
+    },
+    {
+      "abbr": "DM",
+      "title": "Data Maxmudov",
+      "desc": "Data bilan bog'liq kasblarni birgalikda o'rganamiz",
+      "color": "#7C3AED",
+      "links": [
+        {
+          "label": "Telegram",
+          "url": "https://t.me/data_maxmudov"
+        },
+        {
+          "label": "YouTube",
+          "url": "https://www.youtube.com/@data_Maxmudov"
+        }
+      ]
+    },
+    {
+      "abbr": "MM",
+      "title": "Muhandislar Maktabi",
+      "desc": "Muhandislik kasblariga oid ko'nikmalar",
+      "color": "#0369A1",
+      "links": [
+        {
+          "label": "YouTube",
+          "url": "https://youtube.com/channel/UC5hqh0PCO4cmHNjXy1ATmJA"
+        }
+      ]
+    },
+    {
+      "abbr": "MT",
+      "title": "Maxmudovning Tajribasi",
+      "desc": "Ish va o'qish davomida orttirilgan tajribalar blogi",
+      "color": "#475569",
+      "links": [
+        {
+          "label": "Telegram",
+          "url": "https://t.me/Maxmudovning_tajribasi"
+        }
+      ]
+    },
+    {
+      "abbr": "OB",
+      "title": "OfisDarsBot",
+      "desc": "Ofis xodimlari uchun videodarslar, dastur va qo'llanmalar",
+      "color": "#B45309",
+      "links": [
+        {
+          "label": "Telegram",
+          "url": "https://t.me/OfisDarsBot"
+        }
+      ]
+    },
+    {
+      "abbr": "EB",
+      "title": "ExcelDarsBot",
+      "desc": "Excel'ni o'rganish uchun barcha ma'lumotlar",
+      "color": "#15803D",
+      "links": [
+        {
+          "label": "Telegram",
+          "url": "https://t.me/ExcelDarsBot"
+        }
+      ]
+    },
+    {
+      "abbr": "IB",
+      "title": "UzIELTSbot",
+      "desc": "IELTS sertifikatiga tayyorlanuvchilar uchun",
+      "color": "#BE185D",
+      "links": [
+        {
+          "label": "Telegram",
+          "url": "https://t.me/UzIELTSbot"
+        }
+      ]
+    },
+    {
+      "abbr": "AC",
+      "title": "UzAutoCADbot",
+      "desc": "AutoCAD'ni mustaqil o'rganish uchun",
+      "color": "#B91C1C",
+      "links": [
+        {
+          "label": "Telegram",
+          "url": "https://t.me/uzautocadbot"
+        }
+      ]
+    }
+  ],
+  "sites": [
+    {
+      "abbr": "uM",
+      "title": "umaxmudov.uz",
+      "desc": "Muallifning shaxsiy sayti: kurslar, maqolalar va loyihalar",
+      "color": "#374151",
+      "links": [
+        {
+          "label": "Sayt",
+          "url": "https://umaxmudov.uz"
+        }
+      ]
+    },
+    {
+      "abbr": "KS",
+      "title": "Kompyuter Savodxonligi kursi",
+      "desc": "Amaliy videodarslar asosidagi tizimli kurs",
+      "color": "#2563EB",
+      "links": [
+        {
+          "label": "Sayt",
+          "url": "https://www.kompyuter-savodxonligi.uz/"
+        },
+        {
+          "label": "Telegram",
+          "url": "https://t.me/ks_kursi"
+        }
+      ]
+    },
+    {
+      "abbr": "SA",
+      "title": "SunAI.uz",
+      "desc": "Quyosh stansiyalari samaradorligini hududlar bo'yicha hisoblash",
+      "color": "#CA8A04",
+      "links": [
+        {
+          "label": "Sayt",
+          "url": "https://sunai.uz/"
+        }
+      ]
+    }
+  ]
+}
